@@ -1,8 +1,8 @@
+<table align="right"><tr><td><img width="400" src="docs/demo.gif" alt="Typed text changes from Helvetica to a font made from real handwriting"></td></tr></table>
+
 # My Handwriting Font
 
 I turned my own handwriting into a real font file — using just a marker, a photo, and Claude AI.
-
-![Typed text changes from Helvetica to a font made from real handwriting](docs/demo.gif)
 
 ## How It Was Built
 
