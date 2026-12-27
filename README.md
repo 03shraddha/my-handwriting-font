@@ -2,6 +2,8 @@
 
 I turned my own handwriting into a real font file — using just a marker, a photo, and Claude AI.
 
+![Typed text changes from Helvetica to a font made from real handwriting](docs/demo.gif)
+
 ## How It Was Built
 
 ### Step 1 — Write the letters by hand
